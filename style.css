@@ -1,0 +1,73 @@
+body {
+    background-color: #0e1a1f;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 40px;
+    overflow-x: hidden;
+}
+
+h1 span {
+    color: #7CFF00;
+}
+
+.card {
+    background: white;
+    color: black;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.card img {
+    width: 120px;
+}
+
+.buttons {
+    margin-top: 15px;
+    height: 60px;
+    position: relative;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#yes-btn {
+    background-color: #ff2f92;
+    color: white;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+#no-btn {
+    background-color: lightgray;
+    position: absolute;
+    transition: all 0.3s ease;
+    max-width: 120px;
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: floatUp 4s linear forwards;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
